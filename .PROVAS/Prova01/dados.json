@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "nome": "maquina",
+        "setor":"automação",
+        "status":"operando"
+    },
+    {
+        "id":2,
+        "nome":"amontuador",
+        "setor":"produtivo",
+        "status":"parada"
+    },
+    {
+        "id":3,
+        "nome":"cortador",
+        "setor":"retoques",
+        "status":"manutecao"
+    }
+]

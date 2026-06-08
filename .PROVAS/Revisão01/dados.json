@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "maquina": "maquinario",
+        "descricao": "prova",
+        "status": "operando"
+    },
+    {
+        "id": 2,
+        "maquina": "machine",
+        "descricao": "simulado",
+        "status": "parada"
+    },
+    {
+        "id": 3,
+        "maquina": "i want to buy you something but i dont have any miney",
+        "descricao": "foi",
+        "status": "aberta"
+    },
+    {
+        "id": 4,
+        "maquina": "i want to buy you something but i dont have any money",
+        "descricao": "foi",
+        "status": "aberta"
+    },
+    {
+        "id": 5,
+        "maquina": "i want to buy you something but i dont have any money",
+        "descricao": "foi",
+        "status": "aberta"
+    },
+    {
+        "id": 6,
+        "maquina": "ter",
+        "descricao": "mais",
+        "status": "criatividade"
+    },
+    {
+        "id": 7,
+        "maquina": "posso",
+        "descricao": "fazer",
+        "status": "laravel?"
+    },
+    {
+        "id": 8,
+        "maquina": "criatividade",
+        "descricao": "muito",
+        "status": "baixa"
+    }
+]

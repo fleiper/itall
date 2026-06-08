@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "nome": "maquinario",
+        "setor": "prova",
+        "status": "operando"
+    },
+    {
+        "id": 2,
+        "nome": "maquinario",
+        "setor": "prova",
+        "status": "parada"
+    },
+    {
+        "id": 3,
+        "nome": "foi",
+        "setor": "prova",
+        "status": "manutencao"
+    },
+    {
+        "id": 4,
+        "nome": "maquinario",
+        "setor": "prova",
+        "status": "manutencao"
+    },
+    {
+        "id": 5,
+        "nome": "foi",
+        "setor": "prova",
+        "status": "tes"
+    },
+    {
+        "id": 6,
+        "nome": "teste 03",
+        "setor": "testando",
+        "status": "parado"
+    },
+    {
+        "id": 7,
+        "nome": "teste 02",
+        "setor": "prova",
+        "status": "manutencao"
+    },
+    {
+        "id": 8,
+        "nome": "foi",
+        "setor": "prova",
+        "status": "tes"
+    }
+]

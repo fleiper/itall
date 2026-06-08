@@ -1,0 +1,25 @@
+{
+    "name": "laravel/laravel",
+    "type": "project",
+    "description": "Calculadora Cientifica Backend",
+    "keywords": ["laravel", "framework"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^11.0",
+        "doctrine/dbal": "^3.8"
+    },
+    "require-dev": {
+        "laravel/tinker": "^2.9"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "laravel/sail": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

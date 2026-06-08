@@ -1,0 +1,23 @@
+{
+    "name": "laravel/laravel",
+    "type": "project",
+    "description": "API de Autenticação JWT.",
+    "keywords": ["laravel", "framework", "jwt"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^11.0",
+        "laravel/tinker": "^2.9",
+        "tymon/jwt-auth": "^2.1"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "infiniteloop/composer-changelog-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

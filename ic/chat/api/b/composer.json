@@ -1,0 +1,25 @@
+{
+    "name": "laravel/laravel",
+    "type": "project",
+    "description": "API RESTful com JWT e 3 Relacionamentos.",
+    "keywords": ["laravel", "framework"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^11.0",
+        "tymon/jwt-auth": "^2.1"
+    },
+    "require-dev": {
+        "laravel/tinker": "^2.9"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "infyomlabs/laravel-generator-helpers": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

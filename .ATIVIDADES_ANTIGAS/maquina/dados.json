@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "nome": "fellipe",
+        "setor": "dev",
+        "status": "operando"
+    },
+    {
+        "id": 2,
+        "nome": "kevin",
+        "setor": "dev",
+        "status": "parada"
+    },
+    {
+        "id": 3,
+        "nome": "ana",
+        "setor": "dev",
+        "status": "manutencao"
+    },
+    {
+        "id": 4,
+        "nome": "ana juloa",
+        "setor": "prova",
+        "status": "dev"
+    }
+]

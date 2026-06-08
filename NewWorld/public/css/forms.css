@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(137, 204, 226);
+    width: 100%;
+    min-height: 100vh;
+
+}
+
+.dashboard {
+    background-color: lightblue;
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.content {
+    width: 100%;
+    max-width: 700px;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aliceblue;
+}
+
+form {
+    display: flex;
+    gap: 5px;
+    width: 100%;
+    max-width: 500px;
+    flex-direction: column;
+}
+
+form input {
+    border-radius: 10px;
+    padding: 15px;
+    width: 100%
+}
+
+button {
+    width: 150px;
+    flex-direction: row;
+    border-radius: 25px;
+    background-color: rgb(153, 189, 255);
+    color: white;
+    font-size: larger;
+    cursor: pointer;
+
+}
+
+.btn-cancelar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 150px;
+    height: 40px;
+    text-decoration: none;
+    border-radius: 25px;
+    background-color: gray;
+    color: white;
+}
+
+.btn {
+    margin: 5px;
+    gap: 100px;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+}
+
+@media(max-width:768) {
+    .btn {
+        margin: 0px;
+        gap: 2px;
+        display: flex;
+        justify-content: none;
+    }
+}
